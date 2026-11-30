@@ -126,6 +126,7 @@ For a practical companion, work through [Functional Programming in Lean](https:/
 ### Lean
 
 - [Natural Number Game](https://adam.math.hhu.de/#/g/leanprover-community/nng4) - Natural numbers and induction, in a browser game.
+- [Research exercise · TheoremOS](https://app.theoremos.top/practice.html?lang=en) - Definitional equality and diagnosis of a failed proof attempt.
 - [The Lean 4 Theorem Prover and Programming Language (System Description)](https://lean-lang.org/papers/lean4.pdf) - Lean 4's extensibility, metaprogramming, and implementation.
 - [Lean4Lean: Verifying a Typechecker for Lean, in Lean](https://arxiv.org/abs/2403.14064) - An independent Lean kernel, partly verified in Lean.
 
